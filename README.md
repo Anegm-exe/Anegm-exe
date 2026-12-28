@@ -2,14 +2,6 @@
 # Ahmed Negm | Multi-Disciplinary Developer 🧑‍💻
 ### About Me ✨
 Full-stack developer specializing in game development, cybersecurity, and data science. Currently building innovative solutions across multiple domains including 3D modeling, graphic design, and software development.
-
-___________________
-
-### Current Projects 🔭
-- TheLastOfUs (Java Edition) - Ongoing updates and enhancements
-- Unity Dine - Major upgrade in development
-- Eyedecay - Converting from HTML to Next.js platform
-
 ___________________
 
 ### Tech Stack 💻
@@ -177,7 +169,3 @@ ___________________
 Website: [Portfolio](https://eyedecay.vercel.app/Developer)
 Email: tecool.negm@gmail.com
 Phone: +20 102 044 4348
-___________________
-
-### GitHub Stats 📊
-![Your GitHub stats](https://github-readme-stats.vercel.app/api?username=Anegm-exe&show_icons=true&theme=radical)
