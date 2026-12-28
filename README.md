@@ -164,35 +164,19 @@ ___________________
 
 ### Expertise 🎯
 - Game Development with Unity & Java
-- Software Development (Nest.js specialist)
+- Software Development
 - CSS & Frontend Development
-
-___________________
-
-### Experience 🎓
-Previous internships at:
-- ENPPI
-- IDSC
-- Kahromika
-
 ___________________
 
 ### Looking to Collaborate On 👥
 - Game Development Projects
 - Software Development Initiatives
-- 3D Design & Modeling Work
-
 ___________________
 
 ### How to Reach Me 📫
-Website: eyedecay.vercel.app
-
-Email: ahmed.essam@student.giu-uni.de
-
-Phone: 01020444348
-
-Instagram: anegm.exe 
-
+Website: [Portfolio](https://eyedecay.vercel.app/Developer)
+Email: tecool.negm@gmail.com
+Phone: +20 102 044 4348
 ___________________
 
 ### GitHub Stats 📊
