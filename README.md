@@ -1,7 +1,7 @@
 
 # Ahmed Negm | Multi-Disciplinary Developer 🧑‍💻
 ### About Me ✨
-Full-stack developer specializing in game development, cybersecurity, and data science. Currently building innovative solutions across multiple domains including 3D modeling, graphic design, and software development.
+Full-stack developer specializing in game development, cybersecurity, and data science. Currently building innovative solutions across multiple domains.
 ___________________
 
 ### Tech Stack 💻
@@ -155,17 +155,11 @@ ___________________
 ___________________
 
 ### Expertise 🎯
-- Game Development with Unity & Java
-- Software Development
+- Game Development
+- Software arch and flows
 - CSS & Frontend Development
 ___________________
 
 ### Looking to Collaborate On 👥
 - Game Development Projects
 - Software Development Initiatives
-___________________
-
-### How to Reach Me 📫
-Website: [Portfolio](https://eyedecay.vercel.app/Developer)
-Email: tecool.negm@gmail.com
-Phone: +20 102 044 4348
